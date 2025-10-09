@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - My E-Commerce Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyStore</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="auth-links">
+        <a href="login.html" class="btn">Login</a>
+        <a href="signup.html" class="btn btn-primary">Signup</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Shop Section -->
+  <main>
+    <section id="shop">
+      <h1>Our Products</h1>
+
+      <!-- 🔹 Filters & Sorting -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="filter-category">Category:</label>
+          <select id="filter-category">
+            <option value="">All</option>
+            <option value="fashion">Fashion</option>
+            <option value="accessories">Accessories</option>
+            <option value="footwear">Footwear</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-brand">Brand:</label>
+          <select id="filter-brand">
+            <option value="">All</option>
+            <option value="nike">Nike</option>
+            <option value="gucci">Gucci</option>
+            <option value="mk">Michael Kors</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sort-products">Sort By:</label>
+          <select id="sort-products">
+            <option value="">Default</option>
+            <option value="low-high">Price: Low → High</option>
+            <option value="high-low">Price: High → Low</option>
+            <option value="name">Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 🔹 Product List -->
+      <div class="products-container" id="products-container">
+        <div class="product-card" data-category="accessories" data-brand="mk" data-price="20">
+          <img src="images/product1.jpg" alt="watch">
+          <h3>watch</h3>
+          <p>$20.00</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="fashion" data-brand="gucci" data-price="35">
+          <img src="images/product2.jpg" alt="dresses">
+          <h3>dresses</h3>
+          <p>$35.00</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="footwear" data-brand="nike" data-price="50">
+          <img src="images/product3.jpg" alt="shoes">
+          <h3>shoes</h3>
+          <p>$50.00</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="fashion" data-brand="mk" data-price="70">
+          <img src="images/product4.jpg" alt="handbags">
+          <h3>handbags</h3>
+          <p>$70.00</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My E-Commerce Store | All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
